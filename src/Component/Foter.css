@@ -96,7 +96,7 @@ footer {
 /* Mobile Responsiveness */
 @media screen and (max-width: 768px) {
   .footer-container {
-    padding: 0 10px;
+    padding: 0 15px; /* Slightly more padding for better readability */
   }
 
   .footer-center {
@@ -106,51 +106,71 @@ footer {
 
   .footer-logo {
     flex-direction: column;
-    gap: 5px;
-    margin-bottom: 15px;
+    gap: 10px; /* Increased gap for better spacing */
+    margin-bottom: 20px; /* More margin for better visual separation */
   }
 
   .footer-logo img {
-    height: 40px;
+    height: 45px; /* Slightly larger logo for mobile */
+    margin-bottom: 5px;
   }
 
   .footer-logo span:nth-child(2) {
-    font-size: 16px;
+    font-size: 18px; /* Slightly larger font for better readability */
     margin-right: 0;
   }
 
   .live-badge {
     font-size: 14px;
-    padding: 4px 8px;
+    padding: 5px 10px; /* Slightly more padding */
+    align-self: center; /* Center the live badge */
   }
 
   .footer-nav {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
+    flex-direction: row; /* Change to horizontal layout */
+    justify-content: center; /* Center the links */
+    flex-wrap: wrap; /* Allow wrapping if needed */
+    gap: 15px; /* Space between links */
   }
 
   .footer-nav a {
-    font-size: 14px;
+    font-size: 14px; /* Smaller font for horizontal layout */
+    padding: 5px 10px; /* Reduced padding */
+    transition: background-color 0.3s ease;
+  }
+
+  .footer-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
   }
 
   .footer-nav a.active::after {
     bottom: -3px;
+    height: 2px;
   }
 }
 
 /* Smaller Mobile Devices */
 @media screen and (max-width: 480px) {
   .footer-logo img {
-    height: 35px;
+    height: 40px;
   }
 
   .footer-logo span:nth-child(2) {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .live-badge {
     font-size: 12px;
-    padding: 3px 6px;
+    padding: 4px 8px;
+  }
+
+  .footer-nav {
+    gap: 10px; /* Slightly tighter spacing on smaller screens */
+  }
+
+  .footer-nav a {
+    font-size: 12px;
+    padding: 4px 8px;
   }
 }

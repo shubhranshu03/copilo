@@ -261,14 +261,14 @@
     .service-content {
       width: 100%;
       z-index: 2;
-      text-align: center;
-      align-items: center;
+      text-align: left; /* Changed from center */
+      align-items: flex-start; /* Changed from center */
     }
 
     .service-title {
       font-size: 36px; /* Reduced for medium screens */
       color: #ffffff;
-      text-align: center;
+      text-align: left; /* Changed from center */
     }
 
     .service-title span.sol-incinerator {
@@ -294,11 +294,11 @@
     .service-description {
       max-width: 100%;
       font-size: 16px;
-      text-align: center;
+      text-align: left; /* Changed from center */
     }
 
     .service-icon {
-      justify-content: center;
+      justify-content: flex-start; /* Changed from center */
     }
 
     .service-icon-image {
@@ -313,12 +313,12 @@
 
     .card-title {
       font-size: 32px;
-      text-align: center;
+      text-align: left; /* Changed from center */
     }
 
     .card-description {
       font-size: 16px;
-      text-align: center;
+      text-align: left; /* Changed from center */
       max-width: 100%;
     }
   }
@@ -331,6 +331,7 @@
     .service-title {
       font-size: 28px;
       color: #ffffff;
+      text-align: left; /* Added left alignment */
     }
 
     .service-title span.sol-incinerator {
@@ -339,6 +340,7 @@
 
     .service-description {
       font-size: 15px;
+      text-align: left; /* Added left alignment */
     }
 
     .service-icon-image {
@@ -348,11 +350,13 @@
 
     .card-title {
       font-size: 24px;
+      text-align: left; /* Added left alignment */
     }
 
     .card-description {
       font-size: 14px;
       line-height: 1.5;
+      text-align: left; /* Added left alignment */
     }
   }
 
@@ -371,18 +375,22 @@
 
     .service-title {
       font-size: 22px;
+      text-align: left; /* Added left alignment */
     }
 
     .service-description {
       font-size: 13px;
+      text-align: left; /* Added left alignment */
     }
 
     .card-title {
       font-size: 20px;
+      text-align: left; /* Added left alignment */
     }
 
     .card-description {
       font-size: 12px;
+      text-align: left; /* Added left alignment */
     }
 
     .service-icon-image {
