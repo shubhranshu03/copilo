@@ -1,0 +1,193 @@
+/* How to Burn Section Styles */
+.how-to-burn {
+  background-color: #0A0A0A; /* Changed from #000000 */
+  padding: 100px 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.how-to-burn-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 24px;
+}
+
+.how-to-burn-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.section-title {
+  color: #ffffff;
+  font-size: 64px; /* Increased from 48px to 64px */
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  text-align: center;
+  margin-bottom: 80px;
+  line-height: 1.2;
+  width: 100%;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+
+/* Step Cards */
+.step-card {
+  background-color: #000000; /* Set to pure black */
+  border: none; /* Removed border */
+  border-radius: 12px;
+  padding: 40px 32px;
+  text-align: left;
+  position: relative;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-shadow: none; /* Removed box shadow */
+  width: 105%;
+}
+
+.step-icon {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.icon-image {
+  width: 52px; /* Reduced from 64px */
+  height: 52px; /* Reduced from 64px */
+  object-fit: contain;
+  filter: none;
+  align-self: flex-start;
+}
+
+.step-title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin-bottom: 20px;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.step-description {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.step-number {
+  background: none; /* Removed background */
+  border: 1px solid #444444; /* Kept border */
+  color: #888888;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 8px 16px; /* Restored original padding */
+  border-radius: 6px; /* Restored border-radius */
+  display: inline-block;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Removed all hover effects */
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  
+  .section-title {
+    font-size: 56px; /* Reduced proportionally for larger screens */
+    margin-bottom: 60px;
+  }
+
+  .step-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .how-to-burn {
+    padding: 80px 0;
+  }
+  
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .section-title {
+    font-size: 48px; /* Reduced for medium screens */
+    margin-bottom: 50px;
+  }
+  
+  .step-card {
+    padding: 32px 24px;
+    min-height: 250px;
+    width: 100%;
+  }
+  
+  .step-title {
+    font-size: 20px;
+  }
+  
+  .step-description {
+    font-size: 15px;
+  }
+  
+  .icon-image {
+    width: 40px; /* Further reduced for medium screens */
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .how-to-burn {
+    padding: 60px 0;
+  }
+  
+  .section-title {
+    font-size: 36px; /* Reduced for small screens */
+    margin-bottom: 40px;
+  }
+  
+  .step-card {
+    padding: 24px 20px;
+    min-height: 220px;
+    width: 100%;
+  }
+  
+  .step-title {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+  
+  .step-description {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  
+  .icon-image {
+    width: 32px; /* Even smaller for small screens */
+    height: 32px;
+  }
+  
+  .step-icon {
+    margin-bottom: 24px;
+  }
+}

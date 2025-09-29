@@ -1,0 +1,131 @@
+.live-reward-container {
+  background-color: #0A0A0A;
+  color: #fff;
+  width: 100%;
+  max-width: 1200px;
+  margin: 50px auto 0; /* Increased top margin to push section down */
+  padding: 20px;
+  box-sizing: border-box;
+  min-height: 300px; /* Reduced from 400px */
+}
+
+.live-reward-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px; /* Reduced from 20px */
+  font-size: 48px;
+  font-weight: bold;
+  position: relative;
+}
+
+.live-badge {
+  margin-left: 10px;
+  color: #ff0000;
+  font-size: 16px;
+  background-color: rgba(50, 50, 50, 0.7); /* Changed to a more visible gray-black background */
+  padding: 4px 10px; /* Slightly increased padding */
+  border-radius: 4px;
+  border: 1px solid rgba(100, 100, 100, 0.5); /* Added a subtle border for definition */
+  font-weight: bold; /* Made the text slightly bolder */
+}
+
+.live-reward-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-height: 200px; /* Reduced from 250px */
+}
+
+.live-reward-table thead {
+  border-bottom: 1px solid #333;
+}
+
+.live-reward-table th, .live-reward-table td {
+  text-align: left;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.live-reward-table th {
+  color: #888;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.live-reward-table tbody tr {
+  border-bottom: 1px solid #222;
+}
+
+.live-reward-table tbody {
+  min-height: 100px; /* Reduced from 150px */
+} 
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .live-reward-container {
+    width: 100%; /* Full width on mobile */
+    padding: 10px;
+    margin: 20px 0 0; /* Remove auto margins for full-width */
+    box-sizing: border-box;
+  }
+
+  .live-reward-header {
+    font-size: 24px;
+    margin-bottom: 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .live-badge {
+    margin-top: 5px;
+    align-self: center;
+  }
+
+  .live-reward-table {
+    width: 100%;
+    overflow-x: auto;
+    display: block;
+  }
+
+  .live-reward-table thead {
+    display: table-header-group;
+    width: 100%;
+  }
+
+  .live-reward-table tbody {
+    display: table-row-group;
+    width: 100%;
+  }
+
+  .live-reward-table tr {
+    display: table-row;
+    width: 100%;
+  }
+
+  .live-reward-table th,
+  .live-reward-table td {
+    display: table-cell;
+    padding: 8px;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  /* Ensure horizontal scrolling if content is too wide */
+  .live-reward-table {
+    -webkit-overflow-scrolling: touch;
+    overflow-x: auto;
+  }
+}
+
+/* Small mobile devices additional tweaks */
+@media screen and (max-width: 375px) {
+  .live-reward-header {
+    font-size: 20px;
+  }
+
+  .live-reward-table th,
+  .live-reward-table td {
+    padding: 6px;
+    font-size: 12px;
+  }
+} 
